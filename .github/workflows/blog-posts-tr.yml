@@ -21,6 +21,6 @@ jobs:
           feed_list: "https://berkecaglar.com/tr/rss.xml"
           comment_tag_name: "BLOG-TR"
           max_post_count: 5
-          template: "- [$title]($url)$newline"
+          template: "$newline- [$title]($url)"
           commit_message: "Update latest blog posts (TR)"
           enable_keepalive: false # the EN workflow already keeps the repo active
