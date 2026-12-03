@@ -25,8 +25,8 @@ clustering, migrations and the incidents that come with them.
 
 ### Latest writing
 
-<!-- BLOG-EN:START -->- [Adding a Replica to a SQL Server Always On Availability Group: My Checklist](https://berkecaglar.com/blog/always-on-add-replica-checklist/)
-<!-- BLOG-EN:END -->
+<!-- BLOG-EN:START -->
+- [Adding a Replica to a SQL Server Always On Availability Group: My Checklist](https://berkecaglar.com/blog/always-on-add-replica-checklist/)<!-- BLOG-EN:END -->
 
 **Türkçe:**
 
