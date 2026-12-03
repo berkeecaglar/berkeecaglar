@@ -1,0 +1,24 @@
+# Keeps the "Latest writing" list in the GitHub profile README in sync with berkecaglar.com (English RSS).
+# Goes in the berkeecaglar/berkeecaglar repo at .github/workflows/blog-posts-en.yml
+name: Latest blog posts (EN)
+
+on:
+  schedule:
+    - cron: "0 6 * * *" # every day 06:00 UTC (09:00 Istanbul)
+  workflow_dispatch: # "Run workflow" button for an immediate update
+
+permissions:
+  contents: write # the action commits the updated README
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://berkecaglar.com/rss.xml"
+          comment_tag_name: "BLOG-EN"
+          max_post_count: 5
+          template: "- [$title]($url)$newline"
+          commit_message: "Update latest blog posts (EN)"
