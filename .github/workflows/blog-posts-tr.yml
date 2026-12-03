@@ -1,0 +1,26 @@
+# Keeps the Turkish list in the GitHub profile README in sync with berkecaglar.com/tr (Turkish RSS).
+# Goes in the berkeecaglar/berkeecaglar repo at .github/workflows/blog-posts-tr.yml
+# Runs 30 minutes after the EN workflow so the two never push at the same time.
+name: Latest blog posts (TR)
+
+on:
+  schedule:
+    - cron: "30 6 * * *" # every day 06:30 UTC (09:30 Istanbul)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://berkecaglar.com/tr/rss.xml"
+          comment_tag_name: "BLOG-TR"
+          max_post_count: 5
+          template: "- [$title]($url)$newline"
+          commit_message: "Update latest blog posts (TR)"
+          enable_keepalive: false # the EN workflow already keeps the repo active
