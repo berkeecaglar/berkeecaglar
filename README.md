@@ -30,8 +30,7 @@ clustering, migrations and the incidents that come with them.
 
 **Türkçe:**
 
-<!-- BLOG-TR:START -->
-- [SQL Server Always On'a Yeni Replica Eklerken Kontrol Listem](https://berkecaglar.com/tr/blog/always-on-yeni-replica-ekleme/)
+<!-- BLOG-TR:START -->- [SQL Server Always On&#39;a Yeni Replica Eklerken Kontrol Listem](https://berkecaglar.com/tr/blog/always-on-yeni-replica-ekleme/)
 <!-- BLOG-TR:END -->
 
 More on the [blog](https://berkecaglar.com/blog/) · [RSS](https://berkecaglar.com/rss.xml)
