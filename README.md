@@ -31,8 +31,8 @@ clustering, migrations and the incidents that come with them.
 **Türkçe:**
 
 <!-- BLOG-TR:START -->
-- [SQL Server Always On&#39;a Yeni Replica Eklerken Kontrol Listem](https://berkecaglar.com/tr/blog/always-on-yeni-replica-ekleme/)
-<!-- BLOG-TR:END -->
+- [Always On&#39;da Bir Veritabanı Suspended Olduğunda Ne Yapıyorum?](https://berkecaglar.com/tr/blog/always-on-da-bir-always-on-suspended-oldugunda-ne-yapiyorum/)
+- [SQL Server Always On&#39;a Yeni Replica Eklerken Kontrol Listem](https://berkecaglar.com/tr/blog/always-on-yeni-replica-ekleme/)<!-- BLOG-TR:END -->
 
 More on the [blog](https://berkecaglar.com/blog/) · [RSS](https://berkecaglar.com/rss.xml)
 
